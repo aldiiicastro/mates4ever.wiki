@@ -1,7 +1,6 @@
 # Casos de uso
 
-![Mates4Ever-Casos de uso](https://user-images.githubusercontent.com/49459204/189991321-cf4b7aa6-c4f6-4d2e-bac3-5ae464078d2f.jpg)
-
+![Mates4Ever-Casos de uso drawio (1)](https://user-images.githubusercontent.com/49459204/189991982-4b349abd-5ee3-4950-8083-7076f69a41dd.png)
 
 
 ### [Nuevo] Un usuario ve una lista de los animales
