@@ -15,5 +15,5 @@ Nuestro objetivo es crear una aplicacion util tanto para los refugios o rescasti
 - Adoptar o postularse para transito de animales
 - Realizar donaciones
 
-## PPT 
+## PPTs 
 ### [Poc](https://docs.google.com/presentation/d/1j-YSiTc1pVKO1WGZaK2lzhitvkFzgukb5grdzK0N-mk/edit?usp=sharing)
