@@ -1,18 +1,18 @@
 # Mates4Ever
 
-### Motivacion
-Facilitar el proceso para que un animal encuentre un hogar. Creando asi una aplicación movil en la cual se pueda adoptar o transitar animales, como asi tambien publicar animales perdidos. 
+### Motivación
+Facilitar el proceso para que un animal encuentre un hogar. Creando así una aplicación móvil en la cual se pueda adoptar o transitar animales, como así tambien publicar animales perdidos. 
 
-##### ¿Por que una aplicación movil?
-Para que todos puedan acceder a la aplicacion, ya que no todos los refugios cuentan con computadoras. Ademas, tambien es util durante la interaccion entre el dueño y la persona que encontro un animal.
+##### ¿Por qué una aplicación movil?
+Para que todos puedan acceder a la aplicación, ya que no todos los refugios cuentan con computadoras. Además, tambien es útil durante la interacción entre el dueño y la persona que encontró un animal.
 
 ### Objetivo
-Nuestro objetivo es crear una aplicacion util tanto para los refugios o rescastistas y los usuarios.
+Nuestro objetivo es crear una aplicación útil tanto para los refugios o rescastistas y los usuarios.
 
 ### Alcance
 - Publicar animales con el objetivo de adopción o transito
 - Publicar animales perdidos 
-- Adoptar o postularse para transito de animales
+- Adoptar o postularse para tránsito de animales
 - Realizar donaciones
 
 ## PPTs 
