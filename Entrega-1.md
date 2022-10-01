@@ -9,4 +9,5 @@ El usuario puede registrarse e iniciar sesíon al ingresar a la aplicacion
 El usuario puede ver su perfil ingresando desde la barra de navegación
 
 ### [Nuevo] Un usuario publica una mascota
-En la pagina principal, en la parte inferior, esta la opcion de publicar una mascota
+- El usuario ingresa la información de la mascota: nombre, foto, una descripción, antecedentes médicos, fecha aproximada de nacimiento, etc.
+- El sistema debe registrar la mascota
