@@ -1,6 +1,5 @@
 # Casos de uso
-
-![Mates4Ever-Casos de uso-Casos de uso drawio](https://user-images.githubusercontent.com/49459204/193286897-9c4ee2e3-6507-425d-8b70-dc0656f5e863.png)
+![Caso de uso](https://user-images.githubusercontent.com/49459254/197337911-be427855-f77a-4ce3-bea9-df49c6908ca9.png)
 
 ### [Nuevo] Un puede contactar con el dueño
 - El usuario puede apretar un botón de contactar y ver el perfil del dueño de esa publicación.
