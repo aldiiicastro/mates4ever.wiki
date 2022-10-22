@@ -8,7 +8,7 @@
 
 ### [Nuevo] Un usuario ve su perfil
 - El usuario solicita ver su perfil
-- El sistema le muestra la información de su perfil: mail, foto, etc.
+- El sistema le muestra la información de su perfil: mail y foto.
 
 ### [Nuevo] Un usuario publica una mascota
 - El usuario ingresa la información de la mascota: nombre, foto, una descripción, antecedentes médicos, fecha aproximada de nacimiento, etc.
