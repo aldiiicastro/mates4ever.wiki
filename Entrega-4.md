@@ -6,7 +6,7 @@
 
 ### [Modificado] Buscar animales
 - El usuario puede buscar los animales por cercanía, estado, tipo o por un texto.
-- El sistema mostrara los animales que coincidan con lo que pone el usuario.
+- El sistema mostrara los animales que coincidan con la busqueda realizada.
 
 ### [Modificado] Notificaciones
 - El usuario, dueño del animal, recibirá notificaciones cuando haya un comentario nuevo sobre ese animal.
