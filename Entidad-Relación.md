@@ -1,1 +1,1 @@
-![Entidad Relación](https://user-images.githubusercontent.com/49459254/197338436-b2de5383-6234-4204-9e65-005fdd608ef7.png)
+![imagen](https://user-images.githubusercontent.com/49459254/204066512-9a49eb86-ab69-4e73-9e85-c58dc60f3e7c.png)
