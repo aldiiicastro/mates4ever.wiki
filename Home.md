@@ -17,4 +17,4 @@ Nuestro objetivo es crear una aplicación útil tanto para los refugios o rescas
 
 ## Multimedia
 - [Presentación final](https://docs.google.com/presentation/d/1j-YSiTc1pVKO1WGZaK2lzhitvkFzgukb5grdzK0N-mk/edit#slide=id.g1a2986f2433_0_1126)
-- [Demo de la presentación](https://docs.google.com/presentation/d/1j-YSiTc1pVKO1WGZaK2lzhitvkFzgukb5grdzK0N-mk/edit#slide=id.g1a2986f2433_0_1126)
+- [Demo de la presentación](https://drive.google.com/file/d/1G5GZ-xAXl8QU002edbpofYkJ22zMDFSE/view?usp=sharing)
