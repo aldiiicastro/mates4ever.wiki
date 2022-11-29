@@ -16,4 +16,4 @@ Nuestro objetivo es crear una aplicación útil tanto para los refugios o rescas
 - Realizar donaciones
 
 ## PPTs 
-### [Poc](https://docs.google.com/presentation/d/1j-YSiTc1pVKO1WGZaK2lzhitvkFzgukb5grdzK0N-mk/edit?usp=sharing)
+### [Presentación final](https://docs.google.com/presentation/d/1j-YSiTc1pVKO1WGZaK2lzhitvkFzgukb5grdzK0N-mk/edit#slide=id.g1a2986f2433_0_1126)
